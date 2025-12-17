@@ -10,3 +10,19 @@ h1{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     
 }
+
+header{
+    background-color: blue;
+    color: white;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    display: flex;          /* deixa os itens lado a lado */
+    list-style: none;       /* remove as bolinhas */
+    padding: 0;
+    margin: 0;
+    gap: 20px;   
+}
