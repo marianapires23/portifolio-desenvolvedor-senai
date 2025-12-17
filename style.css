@@ -1,28 +1,59 @@
 body{
-    background-color: cadetblue;
     color: white;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     font-size: 15px;
+    background-image: url(fundo2.jpg);
+    background-size: cover;      
+    background-position: center;   
+    background-repeat: no-repeat;  
+    margin: 0;
+    padding: 0;
 }
 
 h1{
-    color: cornsilk;
+    color: rgb(255, 255, 255);
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    
+    margin:25px;
+    font-size: 60px;
 }
 
 header{
-    background-color: blue;
+    background-color: #85888b;
     color: white;
-    display: flex;
     margin: 0;
     padding: 0;
+    display: flex;
+    align-items: center;
 }
 
 ul{
-    display: flex;          /* deixa os itens lado a lado */
-    list-style: none;       /* remove as bolinhas */
+    display: flex;         
+    list-style: none;      
     padding: 0;
     margin: 0;
-    gap: 20px;   
+    gap: 40px;   
+    justify-content: center;
 }
+
+li{
+   font-size: 23px;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+}
+
+.container{
+  display: flex;
+  align-items: center;      
+  text-align: justify;
+  margin: 20px;
+  
+}
+
+p{
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgba(109, 109, 109, 0.74);
+    padding: 20px;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+}
+
